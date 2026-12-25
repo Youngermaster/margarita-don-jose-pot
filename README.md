@@ -13,6 +13,7 @@ with Python scripts. By [Youngermaster](https://github.com/Youngermaster) (Juan 
 | Outside size | 99 x 59 x 71 mm | 100 mm across the mouth, 85 mm high |
 | Status | **modelled, not printed yet** | **printed**, with a cactus living in it |
 | Files | [`v1/`](v1/) | [`v2/`](v2/) |
+| Printables | [Couple planter](https://www.printables.com/model/1977525) | [Round pot](https://www.printables.com/model/1977458) |
 
 ## V2, round
 
